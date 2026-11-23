@@ -19,16 +19,18 @@ Based in Seoul.
 
 ### Open source — Physical AI
 
-A ROS-independent teleoperation stack that turns human hand & arm motion into robot
-joint commands, plus the assets to drive them.
+Hand tracking from the Air Glove (through our Spine app) or Quest hand tracking, retargeted to
+dexterous robot hands. Version 1.0.0 targets Spine 3.0.0.
 
 | Repository | What it is |
 |---|---|
-| [**whatslab-sdk**](https://github.com/whats-lab/whatslab-sdk) | Teleoperation core — receivers, hand/arm retargeting, IK, calibration. Pure Python, no ROS. |
-| [**whatslab-ros2**](https://github.com/whats-lab/whatslab-ros2) | Thin ROS 2 (Jazzy) wrapper exposing the SDK as nodes. |
-| [**dexterous-hand-urdf**](https://github.com/whats-lab/dexterous-hand-urdf) | Curated URDF models for dexterous robot hands. |
+| [**AirGlove-Client**](https://github.com/whats-lab/AirGlove-Client) | Receive Air Glove hand joints (26 OpenXR joints) from Spine and send finger haptics — Python, Unity, Unreal Engine, C/C++. Windows, Linux, macOS. |
+| [**whatslab-sdk**](https://github.com/whats-lab/whatslab-sdk) | Hand retargeting in pure Python, no ROS — Air Glove or Quest hand input to robot-hand joint angles (DexPilot or GeoRT), safety filter, visualization. |
+| [**whatslab-ros2**](https://github.com/whats-lab/whatslab-ros2) | ROS 2 (Jazzy) packages — Air Glove driver, messages, and hand retargeting nodes on top of the SDK. |
+| [**dexterous-hand-urdf**](https://github.com/whats-lab/dexterous-hand-urdf) | URDF models for the dexterous robot hands the SDK supports. |
 
-New here? Start with [**whatslab-sdk**](https://github.com/whats-lab/whatslab-sdk).
+Only need the raw glove data? Start with [**AirGlove-Client**](https://github.com/whats-lab/AirGlove-Client).
+Driving a robot hand? Start with [**whatslab-sdk**](https://github.com/whats-lab/whatslab-sdk).
 
 ### Get in touch
 
