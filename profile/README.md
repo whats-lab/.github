@@ -24,13 +24,13 @@ dexterous robot hands. Version 1.0.0 targets Spine 3.0.0.
 
 | Repository | What it is |
 |---|---|
-| [**AirGlove-Client**](https://github.com/whats-lab/AirGlove-Client) | Receive Air Glove hand joints (26 OpenXR joints) from Spine and send finger haptics — Python, Unity, Unreal Engine, C/C++. Windows, Linux, macOS. |
-| [**whatslab-sdk**](https://github.com/whats-lab/whatslab-sdk) | Hand retargeting in pure Python, no ROS — Air Glove or Quest hand input to robot-hand joint angles (DexPilot or GeoRT), safety filter, visualization. |
-| [**whatslab-ros2**](https://github.com/whats-lab/whatslab-ros2) | ROS 2 (Jazzy) packages — Air Glove driver, messages, and hand retargeting nodes on top of the SDK. |
-| [**dexterous-hand-urdf**](https://github.com/whats-lab/dexterous-hand-urdf) | URDF models for the dexterous robot hands the SDK supports. |
+| [**AirGloveClient_SDK**](https://github.com/whats-lab/AirGloveClient_SDK) | Receive Air Glove hand joints (26 OpenXR joints) from Spine and send finger haptics — Python, C/C++, C# (.NET). Windows, Linux, macOS. |
+| [**Py_AirGlove_SDK**](https://github.com/whats-lab/Py_AirGlove_SDK) | Hand retargeting in pure Python, no ROS — Air Glove or Quest hand input to robot-hand joint angles (DexPilot), safety filter, visualization. |
+| [**Ros2_AirGlove_SDK**](https://github.com/whats-lab/Ros2_AirGlove_SDK) | ROS 2 (Jazzy) packages — Air Glove driver, messages, and hand retargeting nodes on top of the SDK. |
+| [**RoboticsHandURDF_Assets**](https://github.com/whats-lab/RoboticsHandURDF_Assets) | URDF models for the dexterous robot hands the SDK supports. |
 
-Only need the raw glove data? Start with [**AirGlove-Client**](https://github.com/whats-lab/AirGlove-Client).
-Driving a robot hand? Start with [**whatslab-sdk**](https://github.com/whats-lab/whatslab-sdk).
+Only need the raw glove data? Start with [**AirGloveClient_SDK**](https://github.com/whats-lab/AirGloveClient_SDK).
+Driving a robot hand? Start with [**Py_AirGlove_SDK**](https://github.com/whats-lab/Py_AirGlove_SDK).
 
 ### Get in touch
 
